@@ -1,0 +1,60 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="HD2D"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[debug]
+
+gdscript/warnings/native_method_override=1
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=false
+window/stretch/mode="canvas_items"
+
+[importer_defaults]
+
+texture={
+"detect_3d/compress_to": 0,
+"mipmaps/generate": true
+}
+wavefront_obj={
+"generate_tangents": true,
+"offset_mesh": Vector3(0, 0, 0),
+"optimize_mesh": false,
+"scale_mesh": Vector3(1, 1, 1)
+}
+2d_array_texture={
+"compress/mode": 0
+}
+3d_texture={
+"compress/mode": 0
+}
+
+[rendering]
+
+camera/depth_of_field/depth_of_field_bokeh_shape=2
+camera/depth_of_field/depth_of_field_bokeh_quality=2
+environment/ssao/half_size=false
+anti_aliasing/quality/msaa_2d=1
+anti_aliasing/quality/msaa_3d=1
+textures/decals/filter=0
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+anti_aliasing/quality/use_debanding=true
+occlusion_culling/use_occlusion_culling=true
+quality/godrays/sample_number=30
+quality/godrays/use_pcf5=true
+quality/godrays/dither_amount=1.0
